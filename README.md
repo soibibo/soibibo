@@ -22,6 +22,8 @@
 | [InfinityXCapital](https://github.com/soibibo/infinityxcapital) | A Laravel web application. |
 | [aionstech](https://github.com/soibibo/aionstech) | Private repository; access is restricted. |
 
+| [BissmitOS](https://github.com/soibibo/BissmitOS) | Private repository; access is restricted.
+
 ### `~/toolkit`
 
 <p>
