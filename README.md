@@ -20,6 +20,7 @@
 | [QR Code Generator](https://github.com/soibibo/Qrcode-scanner) | Create custom QR codes and download them as PNG or SVG. |
 | [SosoCode](https://github.com/soibibo/sosocode) | A personal portfolio site built with React. |
 | [InfinityXCapital](https://github.com/soibibo/infinityxcapital) | A Laravel web application. |
+| [aionstech](https://github.com/soibibo/aionstech) | Private repository; access is restricted. |
 
 ### `~/toolkit`
 
