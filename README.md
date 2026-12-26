@@ -1,6 +1,8 @@
 <h1 align="center">┌──(soibibo㉿github)-[~]<br>└─$ whoami</h1>
 
-<p align="center"><strong>Soibibo Amakiri</strong><br>Frontend & web developer building useful, polished web experiences.</p>
+<p align="center"><strong>Soibibo Amakiri</strong><br>Full-stack developer building useful web applications, from polished interfaces to backend features.</p>
+
+<p align="center"><a href="https://www.linkedin.com/in/soibiboamakiri7/">LinkedIn</a> · <a href="https://t.me/kinqslee">Telegram</a></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/FOCUS-FRONTEND%20%26%20WEB-00ff41?style=for-the-badge&labelColor=0d1117" alt="Focus: frontend and web development">
