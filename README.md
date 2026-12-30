@@ -1,48 +1,38 @@
-<h1 align="center">┌──(soibibo㉿github)-[~]<br>└─$ whoami</h1>
-
-<p align="center"><strong>Soibibo Amakiri</strong><br>Full-stack developer building useful web applications, from polished interfaces to backend features.</p>
-
-<p align="center"><a href="https://www.linkedin.com/in/soibiboamakiri7/">LinkedIn</a> · <a href="https://t.me/kinqslee">Telegram</a></p>
+<p align="center">
+  <img src="./assets/terminal.svg" width="100%" alt="Terminal: Soibibo Amakiri, full-stack developer building polished interfaces, solid backends and useful tools">
+</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/FOCUS-FRONTEND%20%26%20WEB-00ff41?style=for-the-badge&labelColor=0d1117" alt="Focus: frontend and web development">
+  <a href="https://www.linkedin.com/in/soibiboamakiri7/"><img src="https://img.shields.io/badge/ssh-linkedin-39ff6a?style=for-the-badge&logoColor=39ff6a&labelColor=020a04" alt="LinkedIn"></a>
+  <a href="https://t.me/kinqslee"><img src="https://img.shields.io/badge/ping-telegram-39ff6a?style=for-the-badge&logo=telegram&logoColor=39ff6a&labelColor=020a04" alt="Telegram"></a>
 </p>
+
+### `root@soibibo:~# ls -la ./projects`
+
+| perms | project | payload | access |
+| :--- | :--- | :--- | :--- |
+| `drwxr-xr-x` | [**PyMaster**](https://github.com/soibibo/pymaster) | Interactive Python learning, beginner to advanced | [`live demo`](https://pymaster-alpha.vercel.app) |
+| `drwxr-xr-x` | [**QR Code Generator**](https://github.com/soibibo/Qrcode-scanner) | Custom QR codes, exported as PNG or SVG | `public` |
+| `drwxr-xr-x` | [**SosoCode**](https://github.com/soibibo/sosocode) | Personal portfolio built with React | `public` |
+| `drwxr-xr-x` | [**InfinityXCapital**](https://github.com/soibibo/infinityxcapital) | Laravel web application | `public` |
+| `drwx------` | **aionstech** | `[CLASSIFIED]` | `denied` |
+| `drwx------` | **BissmitOS** | `[CLASSIFIED]` | `denied` |
+
+### `root@soibibo:~# nmap -sV ./toolkit`
 
 ```text
-┌─[soibibo@github]─[~]
-└──╼ $ cat /etc/motd
-     Thoughtful interfaces. Useful tools. Always learning.
+PORT      STATE   SERVICE        LAYER
+3000/tcp  open    react          frontend
+3001/tcp  open    typescript     language
+3002/tcp  open    javascript     language
+3003/tcp  open    tailwindcss    styling
+8000/tcp  open    laravel        backend
 ```
 
-### `~/featured-work`
-
-| Project | What it does |
-| --- | --- |
-| [PyMaster](https://github.com/soibibo/pymaster) · [Live demo](https://pymaster-alpha.vercel.app) | An interactive Python learning experience, from beginner to advanced. |
-| [QR Code Generator](https://github.com/soibibo/Qrcode-scanner) | Create custom QR codes and download them as PNG or SVG. |
-| [SosoCode](https://github.com/soibibo/sosocode) | A personal portfolio site built with React. |
-| [InfinityXCapital](https://github.com/soibibo/infinityxcapital) | A Laravel web application. |
-| [aionstech](https://github.com/soibibo/aionstech) | Private repository; access is restricted. |
-
-| [BissmitOS](https://github.com/soibibo/BissmitOS) | Private repository; access is restricted.
-
-### `~/toolkit`
-
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-00ff41?style=flat-square&logo=typescript&logoColor=0d1117" alt="TypeScript">
-  <img src="https://img.shields.io/badge/JavaScript-00ff41?style=flat-square&logo=javascript&logoColor=0d1117" alt="JavaScript">
-  <img src="https://img.shields.io/badge/React-00ff41?style=flat-square&logo=react&logoColor=0d1117" alt="React">
-  <img src="https://img.shields.io/badge/Tailwind_CSS-00ff41?style=flat-square&logo=tailwindcss&logoColor=0d1117" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/Laravel-00ff41?style=flat-square&logo=laravel&logoColor=0d1117" alt="Laravel">
-</p>
-
-### `~/activity`
+### `root@soibibo:~# tail -f ./activity.log`
 
 <p align="center">
-  <img width="54%" src="https://github-readme-stats.vercel.app/api?username=soibibo&show_icons=true&hide_border=true&theme=chartreuse-dark&bg_color=0d1117&title_color=00ff41&icon_color=00ff41&text_color=c9d1d9" alt="GitHub stats">
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=soibibo&layout=compact&hide_border=true&theme=chartreuse-dark&bg_color=0d1117&title_color=00ff41&text_color=c9d1d9" alt="Most-used languages">
+  <img src="https://streak-stats.demolab.com?user=soibibo&background=020a04&border=1d6b33&ring=39ff6a&fire=ffb000&currStreakNum=d7ffe0&sideNums=d7ffe0&currStreakLabel=39ff6a&sideLabels=39ff6a&dates=6fbf84&stroke=1d6b33" alt="GitHub contribution streak">
 </p>
 
-```text
-└──╼ $ echo "Thanks for stopping by."
-```
+<p align="center"><code>[ connection closed by remote host ]</code></p>
